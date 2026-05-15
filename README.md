@@ -1,29 +1,27 @@
 # Udemy-Kutuphane-Projem-
 Mini Sifre Olusturucu
 
-# 🌸 Sakura Password Generator 🌸
+Selamm  
+Bu proje Python kullanılarak geliştirilmiş tatlı ve kullanışlı bir şifre oluşturucu uygulamasıdır
 
-Merhabaa 🌷  
-Bu proje Python kullanılarak geliştirilmiş tatlı ve kullanışlı bir şifre oluşturucu uygulamasıdır 💻✨
+#Proje Özellikleri 𐙚
 
-## 🌸 Proje Özellikleri
-
-🌷 Normal şifre oluşturma  
-🔢 Sadece sayısal şifre oluşturma  
-🔒 Şifre güç analizi  
-🎀 Menü sistemi  
-✨ Rastgele güvenli şifre üretimi  
+𓆩♡𓆪 Normal şifre oluşturma  
+𓆩♡𓆪 Sadece sayısal şifre oluşturma  
+𓆩♡𓆪 Şifre güç analizi  
+𓆩♡𓆪 Menü sistemi  
+𓆩♡𓆪 Rastgele güvenli şifre üretimi  
 
 ## 🛠 Kullanılan Kütüphaneler
 
 - random
 - string
 
-## 🌸 Amaç
+## Amaç
 
 Bu proje, Python kütüphanelerini öğrenmek ve geliştirmek amacıyla yapılmıştır ✨
 
-## 💻 Örnek Kullanım
+## Örnek Kullanım
 
 ```python
 Kaç Karakterli Bir Şifre İstiyorsunuz?
